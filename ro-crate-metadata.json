@@ -24,11 +24,11 @@
         "passerine"
       ],
       "citation": "10.1038/s41586-020-2649-2",
-      "version": "5451380-dirty",
+      "version": "ee418b0",
       "_git_commit": "54513807f0868b57485a42a6cf48f93fac0b3bcb",
       "dateCreated": "2026-06-04T23:17:00+10:00",
-      "dateModified": "2026-06-04T23:17:00+10:00",
-      "codeRepository": "git@github.com:ModelAtlasofTheEarth/dataset-smoke-test.git",
+      "dateModified": "2026-06-05T00:28:54+10:00",
+      "codeRepository": "https://github.com/ModelAtlasofTheEarth/dataset-smoke-test",
       "hasPart": [
         {
           "@id": "analysis/"
@@ -55,28 +55,6 @@
           "@id": "recordings/observations.csv"
         }
       ]
-    },
-    {
-      "@id": "ro-crate-metadata.json",
-      "@type": "CreativeWork",
-      "conformsTo": {
-        "@id": "https://w3id.org/ro/crate/1.2"
-      },
-      "about": {
-        "@id": "./"
-      }
-    },
-    {
-      "@id": "https://orcid.org/0000-0002-1825-0097",
-      "@type": "Person",
-      "givenName": "Josiah",
-      "familyName": "Carberry",
-      "name": "Josiah Carberry"
-    },
-    {
-      "@id": "#person-lovelace-ada",
-      "@type": "Person",
-      "name": "Lovelace, Ada"
     },
     {
       "@id": "analysis/",
@@ -113,6 +91,28 @@
       "@id": "recordings/observations.csv",
       "@type": "File",
       "contentSize": 55
+    },
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.2"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "https://orcid.org/0000-0002-1825-0097",
+      "@type": "Person",
+      "givenName": "Josiah",
+      "familyName": "Carberry",
+      "name": "Josiah Carberry"
+    },
+    {
+      "@id": "#person-lovelace-ada",
+      "@type": "Person",
+      "name": "Lovelace, Ada"
     }
   ]
 }
